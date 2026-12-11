@@ -1,0 +1,15 @@
+# Maven build outputs
+target/
+
+# Eclipse / STS metadata
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
